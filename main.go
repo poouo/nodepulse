@@ -126,8 +126,8 @@ func main() {
 	staticFS, _ := fs.Sub(staticFiles, "static")
 	mux.Handle("GET /static/", http.StripPrefix("/static/", http.FileServer(http.FS(staticFS))))
 
-	// SPA - serve HTML for non-API routes
-	mux.HandleFunc("GET /", func(w http.ResponseWriter, r *http.Request) {
+	// SPA - serve HTML for non-API routes (no method prefix to avoid conflict with /api/)
+	mux.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
 		if r.URL.Path == "/login" || r.URL.Path == "/login.html" {
 			data, _ := staticFiles.ReadFile("static/login.html")
 			w.Header().Set("Content-Type", "text/html; charset=utf-8")
