@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NodePulse - Login</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<style>
+.login-error { color: var(--danger); font-size: 0.8125rem; text-align: center; margin-top: 0.75rem; display: none; }
+.login-error.show { display: block; }
+</style>
+</head>
+<body>
+<div class="login-page">
+  <div class="login-box">
+    <h1>NodePulse</h1>
+    <p class="subtitle">请登录以管理探针服务器</p>
+    <form id="login-form">
+      <div class="form-group">
+        <label class="form-label" for="username">用户名</label>
+        <input class="form-input" type="text" id="username" name="username" placeholder="请输入用户名" required autofocus>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="password">密码</label>
+        <input class="form-input" type="password" id="password" name="password" placeholder="请输入密码" required>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:0.625rem;">
+        登 录
+      </button>
+      <div class="login-error" id="login-error"></div>
+    </form>
+  </div>
+</div>
+<script src="/static/js/auth.js"></script>
+</body>
+</html>

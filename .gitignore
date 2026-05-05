@@ -1,0 +1,21 @@
+# Binaries
+*.exe
+nodepulse-panel
+nodepulse-agent
+nodepulse-agent-linux-amd64
+nodepulse-agent-windows-amd64.exe
+
+# Data
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+*.test
+*.out

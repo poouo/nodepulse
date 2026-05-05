@@ -1,0 +1,19 @@
+app:
+  title: "NodePulse"
+  host: "0.0.0.0"
+  port: 5000
+
+database:
+  path: "data/probe.db"
+
+auth:
+  admin_username: "admin"
+  admin_password: "admin"
+  jwt_secret: ""
+  jwt_expiry_hours: 24
+
+agent:
+  default_timeout: 30
+  poll_interval: 2
+  heartbeat_interval: 30
+  offline_threshold: 90
